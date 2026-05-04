@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savoria | Fine Dining & Reservations</title>
+    <meta name="description" content="Reserve your table at Savoria. Experience premium fine dining, exquisite menus, and an elegant atmosphere.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Savoria.</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#booking" class="nav-btn">Book Table</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fade-up">A Taste of Perfection</h1>
+            <p class="fade-up delay-1">Experience culinary excellence in an elegant atmosphere.</p>
+            <a href="#booking" class="btn fade-up delay-2">Reserve Your Table Now</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Signature Menu</h2>
+                <p>Discover our chef's hand-crafted masterpieces.</p>
+            </div>
+            
+            <div class="menu-grid">
+                <!-- Menu Item 1 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=600&q=80" alt="Grilled Ribeye Steak" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Grilled Ribeye Steak</h3>
+                        <p>Perfectly aged, grass-fed beef served with roasted asparagus and garlic herb butter.</p>
+                        <span class="price">$45.00</span>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=600&q=80" alt="Truffle Mushroom Pasta" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Truffle Mushroom Pasta</h3>
+                        <p>Handmade tagliatelle tossed in a rich truffle cream sauce with shaved parmesan.</p>
+                        <span class="price">$28.00</span>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1563805042-7684c8a9e9cb?auto=format&fit=crop&w=600&q=80" alt="Chocolate Lava Cake" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Chocolate Lava Cake</h3>
+                        <p>Decadent dark chocolate cake with a molten center, served with vanilla bean ice cream.</p>
+                        <span class="price">$14.00</span>
+                    </div>
+                </div>
+
+                <!-- Menu Item 4 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=600&q=80" alt="Signature Citrus Cocktail" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Signature Citrus Cocktail</h3>
+                        <p>A refreshing blend of premium gin, elderflower, and fresh citrus with a rosemary sprig.</p>
+                        <span class="price">$16.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container about-container">
+            <div class="about-content">
+                <h2>Our Story</h2>
+                <p>Founded on a passion for extraordinary culinary experiences, Savoria offers a modern take on classic fine dining. Our executive chefs source only the finest seasonal ingredients to create dishes that are as visually stunning as they are delicious.</p>
+                <p>Step into our beautifully designed space where ambient lighting, premium service, and exceptional flavors come together to create unforgettable memories.</p>
+                <div class="features">
+                    <div class="feature">
+                        <span class="icon">✨</span>
+                        <span>Premium Ambiance</span>
+                    </div>
+                    <div class="feature">
+                        <span class="icon">🥩</span>
+                        <span>Quality Ingredients</span>
+                    </div>
+                    <div class="feature">
+                        <span class="icon">🍷</span>
+                        <span>Award-Winning Wine</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1578474846511-04ba529f0b88?auto=format&fit=crop&w=800&q=80" alt="Chef preparing a dish" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking-section section-padding">
+        <div class="container booking-container">
+            <div class="booking-content">
+                <h2>Book a Table</h2>
+                <p>Secure your spot for an unforgettable dining experience.</p>
+            </div>
+            <div class="booking-form-wrapper">
+                <form id="booking-form" class="booking-form" novalidate>
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Full Name" required>
+                        <span class="error-message" id="name-error">Please enter your name</span>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Email Address" required>
+                        <span class="error-message" id="email-error">Please enter a valid email</span>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" placeholder="Phone Number" required>
+                        <span class="error-message" id="phone-error">Please enter your phone number</span>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group half">
+                            <input type="date" id="date" name="date" required>
+                            <span class="error-message" id="date-error">Please select a date</span>
+                        </div>
+                        <div class="form-group half">
+                            <input type="time" id="time" name="time" required>
+                            <span class="error-message" id="time-error">Please select a time</span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <select id="guests" name="guests" required>
+                            <option value="" disabled selected>Number of Guests</option>
+                            <option value="1">1 Person</option>
+                            <option value="2">2 People</option>
+                            <option value="3">3 People</option>
+                            <option value="4">4 People</option>
+                            <option value="5">5 People</option>
+                            <option value="6+">6+ People</option>
+                        </select>
+                        <span class="error-message" id="guests-error">Please select number of guests</span>
+                    </div>
+                    <button type="submit" class="btn btn-full">Confirm Reservation</button>
+                </form>
+                
+                <!-- Success Message -->
+                <div id="success-message" class="success-message hidden">
+                    <div class="success-icon">✓</div>
+                    <h3>Reservation Confirmed!</h3>
+                    <p>Thank you, <span id="guest-name"></span>. We have received your booking and will send a confirmation email shortly.</p>
+                    <button id="book-another" class="btn btn-outline">Book Another Table</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Visit Us</h2>
+                <p>We look forward to welcoming you.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h4>📍 Address</h4>
+                        <p>123 Culinary Avenue, Food District, NY 10001</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>📞 Phone</h4>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>✉️ Email</h4>
+                        <p>reservations@savoria.com</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>🕒 Opening Hours</h4>
+                        <p>Mon-Thu: 5:00 PM - 10:30 PM<br>Fri-Sun: 4:00 PM - 11:30 PM</p>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.119763973046!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1683220000000!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="logo">Savoria.</a>
+                <p>Elevating the art of dining through passion and culinary excellence.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram">IG</a>
+                    <a href="#" aria-label="Facebook">FB</a>
+                    <a href="#" aria-label="Twitter">TW</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Savoria Restaurant. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
